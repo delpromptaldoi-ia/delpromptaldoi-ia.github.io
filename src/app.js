@@ -11,7 +11,7 @@ const GLOS = [
   ['Saltar lo que ya sabes', 'Si dominas un tema, responde su pregunta sin ver el vídeo. Si aciertas, la micropíldora cuenta como superada.'],
   ['Repaso espaciado', 'Las preguntas que aciertas vuelven a aparecer al cabo de 1, 3 y 7 días. Recordar con espacio entre repasos fija lo aprendido.'],
   ['El tutor socrático', 'Te hace una pregunta cada vez, te da pistas graduadas y se apoya solo en el fragmento del curso. Si cita el fragmento, el código comprueba que la cita existe; si no aparece, lo marca con ⚠.'],
-  ['Preguntas revisadas y generadas', 'Las preguntas de la sesión 1 están escritas y revisadas por el profesor. En las demás sesiones, con tu clave, la IA genera la pregunta a partir de la transcripción y debe aportar una cita literal que el código comprueba.'],
+  ['Preguntas revisadas y generadas', 'Las preguntas de la sesión 1 están escritas y revisadas por el profesor. Las de las demás sesiones las ha generado una IA a partir de la transcripción, con una cita literal comprobada por código, y se marcan como no revisadas hasta que el profesor las revise.'],
   ['Idioma', 'Los vídeos, las transcripciones y las preguntas del curso están en español. La interfaz y el tutor hablan tu idioma.'],
   ['Privacidad', 'Tu progreso se guarda solo en este navegador. Al tutor le llegan el fragmento del curso, tu asignatura y lo que escribes, con los datos personales enmascarados.'],
   ['Tu clave de IA', 'Funciona con OpenAI, Google Gemini o Anthropic Claude. Cada persona usa su clave y paga su uso: con un modelo económico, una micropíldora con tutor cuesta una fracción de céntimo.'],
@@ -340,13 +340,13 @@ $('btnExped').onclick = async () => { try { dl('expediente_aprendia.docx', await
 /* ── pantalla 6: modo autor ── */
 let AUT = {corre: false, stop: false};
 function pintaAutor() {
-  const rev = MICRO.filter(m => m.c).length, gen = MICRO.filter(m => !m.c && S.gen[m.id] && S.gen[m.id].ok).length, mal = MICRO.filter(m => !m.c && S.gen[m.id] && !S.gen[m.id].ok).length, pend = MICRO.length - rev - gen;
+  const rev = MICRO.filter(m => m.c && m.c.r).length, gen = MICRO.filter(m => !(m.c && m.c.r) && contenido(m)).length, mal = MICRO.filter(m => !m.c && S.gen[m.id] && !S.gen[m.id].ok).length, pend = MICRO.length - rev - gen;
   $('autorResumen').innerHTML = `<h3>${esc(t('Banco de preguntas'))}</h3><p>${esc(t('{0} revisadas por el profesor · {1} generadas con cita comprobada · {2} pendientes', rev, gen, pend))}${mal ? ' · ' + esc(t('{0} descartadas por cita no encontrada', mal)) : ''}</p>
     <p class="help">${esc(t('Cada pregunta es una llamada corta a la IA (unos 1.000 tokens de entrada). Con un modelo económico, el banco completo cuesta unos céntimos.'))}</p>
     <div class="actions">${[2, 3, 4].map(s => `<button class="btn btn-ghost btn-sm" data-gens="${s}" type="button" ${AUT.corre ? 'disabled' : ''}>${ico('sparkles')}<span>${esc(t('Generar las pendientes de la sesión {0}', s))}</span></button>`).join('')}${AUT.corre ? `<button class="btn btn-ghost btn-sm" id="btnAutStop" type="button">${esc(t('Detener'))}</button>` : ''}</div>
     <div class="actions"><button class="btn btn-primary btn-sm" id="btnAutExp" type="button">${ico('download')}<span>${esc(t('Exportar el banco (JSON)'))}</span></button><label class="btn btn-ghost btn-sm">${ico('upload')}<span>${esc(t('Importar un banco'))}</span><input type="file" id="autImp" accept=".json,application/json" hidden></label></div><p class="help" id="autEst"></p>`;
-  const filas = MICRO.filter(m => !m.c && S.gen[m.id]);
-  $('autorLista').innerHTML = `<h3>${esc(t('Preguntas generadas'))}</h3>` + (filas.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(t('Micropíldora'))}</th><th>${esc(t('Pregunta'))}</th><th>${esc(t('Cita'))}</th></tr></thead><tbody>${filas.map(m => { const q = S.gen[m.id]; return `<tr><td><b>${esc(m.id)}</b><br><small>${esc(q.t)}</small></td><td>${esc(q.p)}<br><small>${q.o.map((o, j) => (j === q.c ? '✓ ' : '· ') + esc(o)).join('<br>')}</small></td><td>${q.ok ? '✓' : '⚠'} <small>«${esc(q.cita)}»</small></td></tr>`; }).join('')}</tbody></table></div>` : `<p class="empty">${esc(t('Aún no hay preguntas generadas.'))}</p>`);
+  const filas = MICRO.filter(m => m.c ? !m.c.r : S.gen[m.id]);
+  $('autorLista').innerHTML = `<h3>${esc(t('Preguntas generadas'))}</h3>` + (filas.length ? `<div class="table-wrap"><table><thead><tr><th>${esc(t('Micropíldora'))}</th><th>${esc(t('Pregunta'))}</th><th>${esc(t('Cita'))}</th></tr></thead><tbody>${filas.map(m => { const q = m.c || S.gen[m.id]; return `<tr><td><b>${esc(m.id)}</b><br><small>${esc(q.t)}</small></td><td>${esc(q.p)}<br><small>${q.o.map((o, j) => (j === q.c ? '✓ ' : '· ') + esc(o)).join('<br>')}</small></td><td>${m.c || q.ok ? '✓' : '⚠'} <small>«${esc(q.cita)}»</small></td></tr>`; }).join('')}</tbody></table></div>` : `<p class="empty">${esc(t('Aún no hay preguntas generadas.'))}</p>`);
 }
 $('autorResumen').addEventListener('click', async e => {
   const b = e.target.closest('[data-gens]');
