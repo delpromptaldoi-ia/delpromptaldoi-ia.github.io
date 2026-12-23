@@ -18,7 +18,7 @@ const YT = {
   'S4_18': 'ISFsAiF6ldI', 'S4_19': 'GeHMMxZs0x0', 'S4_20': 'SXIVMcTc2SY', 'S4_21': 'PCQra-ursc4'
 };
 const LINKS = {
-  curso: 'https://fborrasumh.github.io/pdi_ia2027/',
+  curso: 'https://delpromptaldoi.github.io/',
   galeria: 'https://docs.google.com/forms/d/e/1FAIpQLScwlybcNoC-5ud2T-CEJkEsOJ2FcDizuJU-eAXDZUnNObFHCg/viewform',
   certificado: ''
 };
