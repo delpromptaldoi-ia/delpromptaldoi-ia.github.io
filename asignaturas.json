@@ -1,6 +1,6 @@
 {
  "formato": "campusia-asignaturas/1",
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-23",
  "descripcion": "Registro de apps de asignatura con IA. Galería curada: apps en coautoría con el profesorado de cada asignatura. Galería del curso: apps entregadas en «Del prompt al DOI», tras la comprobación automática.",
  "universidades": {
   "UMH": "Universidad Miguel Hernández de Elche (España)",
@@ -1206,6 +1206,169 @@
    "galeria": "curada"
   },
   {
+   "id": "gembia",
+   "nombre": "GembIA",
+   "url": "https://fborrasumh.github.io/gembia/",
+   "repo": "https://github.com/fborrasumh/gembia",
+   "doi": "10.5281/zenodo.25535235",
+   "universidad": "UMH",
+   "titulacion": "Máster en Administración y Dirección de Empresas (MBA)",
+   "asignatura": "Dirección de Operaciones, Innovación y Calidad",
+   "codigo": "3217",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Ignacio Mira Solves",
+     "orcid": "0000-0001-9585-4487",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "David León Espí",
+     "afiliacion": "Servicio de Calidad, Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Ana Isabel Román Sánchez",
+     "afiliacion": "Profesorado externo del MBA, Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Tomás Martínez Gámez",
+     "afiliacion": "Profesorado externo del MBA, Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Francisco Ibáñez García",
+     "afiliacion": "Profesorado externo del MBA, Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Korinna Mollá Latorre",
+     "afiliacion": "Profesorado externo del MBA, Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh8713",
+   "nombre": "umh8713",
+   "url": "https://campusia-emotionmaster.github.io/umh8713/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8713",
+   "doi": "10.5281/zenodo.25540647",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Proteger la propiedad intelectual y poner en marcha una empresa",
+   "codigo": "8713",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Asia Fernández-Carvajal",
+     "orcid": "0000-0003-2741-1427",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Antonio Bolaños López",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Antonio Ferrer-Montiel",
+     "orcid": "0000-0002-2973-6607",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh8714",
+   "nombre": "umh8714",
+   "url": "https://campusia-emotionmaster.github.io/umh8714/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8714",
+   "doi": "10.5281/zenodo.25540671",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Pensamiento de diseño para la resolución de problemas",
+   "codigo": "8714",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Asia Fernández-Carvajal",
+     "orcid": "0000-0003-2741-1427",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh8715",
+   "nombre": "umh8715",
+   "url": "https://campusia-emotionmaster.github.io/umh8715/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8715",
+   "doi": "10.5281/zenodo.25540682",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Plan de negocios y emprendimiento",
+   "codigo": "8715",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Antonio Ferrer-Montiel",
+     "orcid": "0000-0002-2973-6607",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Asia Fernández-Carvajal",
+     "orcid": "0000-0003-2741-1427",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Barrajón-Catalán",
+     "orcid": "0000-0001-8113-0795",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
    "id": "controlmotoria",
    "nombre": "ControlMotorIA",
    "url": "https://fborrasumh.github.io/controlmotoria/",
@@ -2247,6 +2410,139 @@
    "galeria": "curada"
   },
   {
+   "id": "umh8711",
+   "nombre": "umh8711",
+   "url": "https://campusia-emotionmaster.github.io/umh8711/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8711",
+   "doi": "10.5281/zenodo.25535929",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Evaluación de seguridad",
+   "codigo": "8711",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Isabel Devesa Giner",
+     "orcid": "0000-0003-0922-453X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Magdalena Nikolaeva-Koleva",
+     "orcid": "0000-0002-2617-3108",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Barrajón-Catalán",
+     "orcid": "0000-0001-8113-0795",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Losada-Echeberría",
+     "orcid": "0000-0002-9083-3692",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh8712",
+   "nombre": "umh8712",
+   "url": "https://campusia-emotionmaster.github.io/umh8712/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8712",
+   "doi": "10.5281/zenodo.25537991",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Nuevas tecnologías en el diseño y desarrollo de productos para el cuidado de la piel",
+   "codigo": "8712",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Asia Fernández-Carvajal",
+     "orcid": "0000-0003-2741-1427",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Barrajón-Catalán",
+     "orcid": "0000-0001-8113-0795",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh8716",
+   "nombre": "umh8716",
+   "url": "https://campusia-emotionmaster.github.io/umh8716/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8716",
+   "doi": "10.5281/zenodo.25540691",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Trabajo Fin de Máster",
+   "codigo": "8716",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Asia Fernández-Carvajal",
+     "orcid": "0000-0003-2741-1427",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Herranz-López",
+     "orcid": "0000-0002-1819-7978",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Isabel Devesa Giner",
+     "orcid": "0000-0003-0922-453X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Magdalena Nikolaeva-Koleva",
+     "orcid": "0000-0002-2617-3108",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Barrajón-Catalán",
+     "orcid": "0000-0001-8113-0795",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
    "id": "posologia",
    "nombre": "PosologIA",
    "url": "https://fborrasumh.github.io/posologia/",
@@ -2802,6 +3098,37 @@
     }
    ],
    "idiomas": null,
+   "galeria": "curada"
+  },
+  {
+   "id": "costuria",
+   "nombre": "CosturIA",
+   "url": "https://fborrasumh.github.io/costuria/",
+   "repo": "https://github.com/fborrasumh/costuria",
+   "doi": "10.5281/zenodo.25538081",
+   "universidad": "UMH",
+   "titulacion": "Grado en Gestión, Tecnología y Moda",
+   "asignatura": "Automatización y Robotización de la Producción",
+   "codigo": "8529",
+   "rama": "Ingeniería y Arquitectura",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Rafael Puerto Manchón",
+     "orcid": "0000-0003-2326-2743",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
    "galeria": "curada"
   },
   {
