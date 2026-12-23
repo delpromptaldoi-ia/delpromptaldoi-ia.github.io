@@ -42,7 +42,7 @@ async def main():
         await p.fill('#chatIn', 'Mi correo es ana.perez@umh.es y creo que es la entrada'); await p.click('#btnChat'); await h.esp("document.querySelectorAll('.nu-msg.tu').length>=2")
         check('ana.perez@umh.es' not in json.dumps(h.seen[-1]), 'el correo se enmascara antes de enviarlo')
         # pregunta generada: la primera con cita falsa se reintenta, la segunda pasa
-        await p.evaluate("S.cur='S2_01_02'; go(3)"); await p.wait_for_timeout(200)
+        await p.evaluate("delete microDe('S2_01_02').c; S.cur='S2_01_02'; go(3)"); await p.wait_for_timeout(200)
         await p.click('#btnGenQ'); await h.esp("S.gen['S2_01_02']")
         check(await p.evaluate("S.gen['S2_01_02'].ok") and reply.n == 2, 'cita falsa rechazada; reintento con cita real aceptado')
         check(await p.locator('input[name=pred]').count() == 3, 'la pregunta generada entra en el ciclo')
