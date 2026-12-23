@@ -11,7 +11,7 @@ const GLOS = [
   ['Saltar lo que ya sabes', 'Si dominas un tema, responde su pregunta sin ver el vídeo. Si aciertas, la micropíldora cuenta como superada.'],
   ['Repaso espaciado', 'Las preguntas que aciertas vuelven a aparecer al cabo de 1, 3 y 7 días. Recordar con espacio entre repasos fija lo aprendido.'],
   ['El tutor socrático', 'Te hace una pregunta cada vez, te da pistas graduadas y se apoya solo en el fragmento del curso. Si cita el fragmento, el código comprueba que la cita existe; si no aparece, lo marca con ⚠.'],
-  ['Preguntas revisadas y generadas', 'Las preguntas de la sesión 1 están escritas y revisadas por el profesor. Las de las demás sesiones las ha generado una IA a partir de la transcripción, con una cita literal comprobada por código, y se marcan como no revisadas hasta que el profesor las revise.'],
+  ['Preguntas revisadas y generadas', 'Las preguntas de la sesión 1 están escritas y revisadas por el profesor. Las de las demás sesiones las ha generado una IA a partir de la transcripción, con una cita literal comprobada por código, y las ha revisado el profesor.'],
   ['Idioma', 'Los vídeos, las transcripciones y las preguntas del curso están en español. La interfaz y el tutor hablan tu idioma.'],
   ['Privacidad', 'Tu progreso se guarda solo en este navegador. Al tutor le llegan el fragmento del curso, tu asignatura y lo que escribes, con los datos personales enmascarados.'],
   ['Tu clave de IA', 'Funciona con OpenAI, Google Gemini o Anthropic Claude. Cada persona usa su clave y paga su uso: con un modelo económico, una micropíldora con tutor cuesta una fracción de céntimo.'],
