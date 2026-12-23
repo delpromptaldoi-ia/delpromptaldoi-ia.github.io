@@ -23,7 +23,7 @@ Aprende con IA como aprenderán tus estudiantes. El curso «Del prompt al DOI» 
 ## De dónde salen las preguntas
 
 - **Sesión 1 (50 micropíldoras):** preguntas escritas a mano a partir de la transcripción, marcadas como revisadas.
-- **Sesiones 2-4 (129):** la IA propone la pregunta a partir de la transcripción y debe aportar una cita literal de 8-25 palabras. El código comprueba la cita; si no aparece, reintenta una vez y, si vuelve a fallar, descarta la pregunta. Estas preguntas se marcan como «aún no revisadas por el profesor». Sin clave, esas micropíldoras se pueden ver y marcar como vistas.
+- **Sesiones 2-4 (129):** generadas por una IA (Claude) a partir de la transcripción, cada una con una cita literal comprobada por código. Se marcan como «aún no revisadas por el profesor» (`r:0` en `src/curriculum.js`); al revisarlas se pasan a `r:1`.
 
 Para incorporar un banco revisado a la app: modo autor → «Exportar el banco (JSON)» → revisar → pasar las preguntas a `src/curriculum.js` como `c:{t,i,p,o,c,r:1}` y volver a montar con `python3 build.py`.
 
