@@ -3,7 +3,7 @@
 Aprende con IA como aprenderán tus estudiantes. El curso «Del prompt al DOI» (Universidad Miguel Hernández de Elche) convertido en micropíldoras de dos o tres minutos, con un tutor de IA socrático. Aplicación web de un solo fichero.
 
 **Usar la app:** https://delpromptaldoi-ia.github.io/
-**Portal del curso:** https://fborrasumh.github.io/pdi_ia2027/
+**Portal del curso:** https://delpromptaldoi.github.io/
 
 **Idiomas:** español (por defecto), inglés y portugués; selector en la barra superior (o `?lang=en` / `?lang=pt`). Los vídeos, las transcripciones y las preguntas del curso están en español; la interfaz y el tutor hablan el idioma elegido.
 
