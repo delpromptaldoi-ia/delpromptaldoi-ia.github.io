@@ -1,0 +1,65 @@
+{
+  "slug": "aprendia",
+  "name": "AprendIA",
+  "tagline": "Aprende con IA como aprenderán tus estudiantes",
+  "eyebrow": "Del prompt al DOI · Study Abroad · Universidad Miguel Hernández de Elche",
+  "h1": "Aprende con IA *como aprenderán tus estudiantes*",
+  "lede": "Las sesiones de «Del prompt al DOI» en micropíldoras de dos o tres minutos, con un tutor de IA socrático que pregunta en lugar de responder. Al final, entregas la app de tu asignatura.",
+  "logo_icon": "chat",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "i18n": {
+    "en": {
+      "title": "AprendIA · Learn with AI the way your students will",
+      "eyebrow": "From prompt to DOI · Study Abroad · Miguel Hernández University of Elche",
+      "h1": "Learn with AI *the way your students will*",
+      "lede": "The sessions of «From prompt to DOI» in two- to three-minute micro-lessons, with a Socratic AI tutor that asks instead of answering. At the end, you deliver the app for your course."
+    },
+    "pt": {
+      "title": "AprendIA · Aprenda com IA como os seus alunos vão aprender",
+      "eyebrow": "Do prompt ao DOI · Study Abroad · Universidade Miguel Hernández de Elche",
+      "h1": "Aprenda com IA *como os seus alunos vão aprender*",
+      "lede": "As sessões de «Do prompt ao DOI» em micropílulas de dois ou três minutos, com um tutor de IA socrático que pergunta em vez de responder. No fim, entrega a app da sua unidade curricular."
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ],
+  "idea_credit": "",
+  "catalog": {
+    "cat": "doc",
+    "icon": "ti-message-question",
+    "sub_es": "Curso «Del prompt al DOI» con tutor socrático",
+    "desc_es": "Micropíldoras de las cuatro sesiones del curso con un tutor de IA que pregunta en lugar de responder, retos por sesión y entrega de la app de tu asignatura.",
+    "sub_en": "«From prompt to DOI» course with a Socratic tutor",
+    "desc_en": "Micro-lessons from the four course sessions with an AI tutor that asks instead of answering, a challenge per session and delivery of your course app.",
+    "tit_es": "Profesorado universitario",
+    "comp_es": "Formación del profesorado",
+    "tit_en": "University teachers",
+    "comp_en": "Teacher training"
+  },
+  "app_js": [
+    "i18n.js",
+    "curriculum.js",
+    "videos.js",
+    "app.js"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ]
+}

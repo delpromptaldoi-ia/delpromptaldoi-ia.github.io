@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo así."
+title: "AprendIA"
+abstract: "El curso «Del prompt al DOI» (UMH) en micropíldoras con un tutor de IA socrático: aprende con IA como aprenderán tus estudiantes."
+type: software
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+url: "https://delpromptaldoi-ia.github.io/"
+repository-code: "https://github.com/delpromptaldoi-ia/delpromptaldoi-ia.github.io"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"

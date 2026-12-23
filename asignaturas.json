@@ -1,0 +1,3335 @@
+{
+ "formato": "campusia-asignaturas/1",
+ "actualizado": "2026-12-21",
+ "descripcion": "Registro de apps de asignatura con IA. Galería curada: apps en coautoría con el profesorado de cada asignatura. Galería del curso: apps entregadas en «Del prompt al DOI», tras la comprobación automática.",
+ "universidades": {
+  "UMH": "Universidad Miguel Hernández de Elche (España)",
+  "UPEC": "Universidad Politécnica Estatal del Carchi (Ecuador)",
+  "UNPHU": "Universidad Nacional Pedro Henríquez Ureña (República Dominicana)"
+ },
+ "ramas": [
+  "Agroalimentaria",
+  "Ciencias",
+  "Ciencias Sociales y Jurídicas",
+  "Ciencias de la Salud",
+  "Ingeniería y Arquitectura"
+ ],
+ "apps": [
+  {
+   "id": "fisicoquimia",
+   "nombre": "FisicoquimIA",
+   "url": "https://fborrasumh.github.io/fisicoquimia/",
+   "repo": "https://github.com/fborrasumh/fisicoquimia",
+   "doi": "10.5281/zenodo.23884076",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ciencia y Tecnología de los Alimentos",
+   "asignatura": "Propiedades Físico-Químicas de Alimentos",
+   "codigo": "1536",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Juana Fernández López",
+     "orcid": "0000-0002-4771-8437",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Luis Noguera Artiaga",
+     "orcid": "0000-0001-9269-1125",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "funcionalia",
+   "nombre": "FuncionalIA",
+   "url": "https://fborrasumh.github.io/funcionalia/",
+   "repo": "https://github.com/fborrasumh/funcionalia",
+   "doi": "10.5281/zenodo.23822320",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ciencia y Tecnología de los Alimentos",
+   "asignatura": "Alimentos Funcionales",
+   "codigo": "1548",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María José Frutos Fernández",
+     "orcid": "0000-0003-0620-5050",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "frutalia",
+   "nombre": "FrutalIA",
+   "url": "https://fborrasumh.github.io/frutalia/",
+   "repo": "https://github.com/fborrasumh/frutalia",
+   "doi": "10.5281/zenodo.23161695",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ingeniería Agroalimentaria y Agroambiental",
+   "asignatura": "Fruticultura",
+   "codigo": "2306",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Francisca Hernández García",
+     "orcid": "0000-0003-3739-8748",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "calidadia",
+   "nombre": "CalidadIA",
+   "url": "https://fborrasumh.github.io/calidadia/",
+   "repo": "https://github.com/fborrasumh/calidadia",
+   "doi": "10.5281/zenodo.23843518",
+   "universidad": "UMH",
+   "titulacion": "Máster Universitario en Ingeniería Agronómica",
+   "asignatura": "Gestión de la Calidad y la Seguridad Agroalimentaria",
+   "codigo": "3490",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María José Frutos Fernández",
+     "orcid": "0000-0003-0620-5050",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "mejoria",
+   "nombre": "MejorIA",
+   "url": "https://fborrasumh.github.io/mejoria/",
+   "repo": "https://github.com/fborrasumh/mejoria",
+   "doi": "10.5281/zenodo.25336331",
+   "universidad": "UMH",
+   "titulacion": "Máster Universitario en Ingeniería Agronómica",
+   "asignatura": "Biotecnología y Mejora Vegetal",
+   "codigo": "3486",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Santiago García Martínez",
+     "orcid": "0000-0002-8586-4064",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Aranzazu Alonso Sanchis",
+     "orcid": "0000-0002-2292-9385",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "vinia",
+   "nombre": "VinIA",
+   "url": "https://fborrasumh.github.io/vinia/",
+   "repo": "https://github.com/fborrasumh/vinia",
+   "doi": "10.5281/zenodo.25466102",
+   "universidad": "UMH",
+   "titulacion": "Máster Universitario en Viticultura y Enología",
+   "asignatura": "Vinos del Mundo",
+   "codigo": "3194",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "David Bernardo López Lluch",
+     "orcid": "0000-0001-7901-7208",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Irene Arias Navarro",
+     "orcid": "0000-0002-0537-9713",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Ascensión Molina Huertas",
+     "afiliacion": "Profesora externa del Máster Universitario en Viticultura y Enología, UMH"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "agroindustria",
+   "nombre": "AgroindustrIA",
+   "url": "https://fborrasumh.github.io/agroindustria/",
+   "repo": "https://github.com/fborrasumh/agroindustria",
+   "doi": "10.5281/zenodo.23823263",
+   "universidad": "UMH",
+   "titulacion": "Máster en Gestión y Diseño de Proyectos e Instalaciones",
+   "asignatura": "Proyectos de Industrias Agroalimentarias",
+   "codigo": "2778",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Joaquín Julián Pastor Pérez",
+     "orcid": "0000-0002-3065-2494",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María José Frutos Fernández",
+     "orcid": "0000-0003-0620-5050",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "enlacia",
+   "nombre": "EnlacIA",
+   "url": "https://fborrasumh.github.io/enlacia/",
+   "repo": "https://github.com/fborrasumh/enlacia",
+   "doi": "10.5281/zenodo.25466104",
+   "universidad": "UMH",
+   "titulacion": "Grado en Estadística Empresarial",
+   "asignatura": "Modelos Lineales Generalizados",
+   "codigo": "8370",
+   "rama": "Ciencias",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Asunción Martínez Mayoral",
+     "afiliacion": "Universidad Miguel Hernández de Elche",
+     "orcid": "0000-0001-6944-7335"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "ingenia",
+   "nombre": "IngenIA",
+   "url": "https://fborrasumh.github.io/ingenia/",
+   "repo": "https://github.com/fborrasumh/ingenia",
+   "doi": "10.5281/zenodo.23651306",
+   "universidad": "UMH",
+   "titulacion": "Grado en Biotecnología",
+   "asignatura": "Ingeniería Genética",
+   "codigo": "1401",
+   "rama": "Ciencias",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Luis Micol Molina",
+     "orcid": "0000-0002-0396-1750",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "proteia",
+   "nombre": "ProteIA",
+   "url": "https://fborrasumh.github.io/proteia/",
+   "repo": "https://github.com/fborrasumh/proteia",
+   "doi": "10.5281/zenodo.23602305",
+   "universidad": "UMH",
+   "titulacion": "Grado en Biotecnología",
+   "asignatura": "Estructura y Función de las Proteínas",
+   "codigo": "1409",
+   "rama": "Ciencias",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Dolores Herranz López",
+     "orcid": "0000-0002-1819-7978",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "proteomia",
+   "nombre": "ProteomIA",
+   "url": "https://fborrasumh.github.io/proteomia/",
+   "repo": "https://github.com/fborrasumh/proteomia",
+   "doi": "10.5281/zenodo.23646272",
+   "universidad": "UMH",
+   "titulacion": "Grado en Biotecnología",
+   "asignatura": "Proteómica",
+   "codigo": "1410",
+   "rama": "Ciencias",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Vicente Micol Molina",
+     "orcid": "0000-0001-8089-0696",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "virologia",
+   "nombre": "VirologIA",
+   "url": "https://fborrasumh.github.io/virologia/",
+   "repo": "https://github.com/fborrasumh/virologia",
+   "doi": "10.5281/zenodo.23361886",
+   "universidad": "UMH",
+   "titulacion": "Grado en Biotecnología",
+   "asignatura": "Virología",
+   "codigo": "1394",
+   "rama": "Ciencias",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Luis Pérez García-Estañ",
+     "orcid": "0000-0003-4078-8763",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María del Mar Ortega-Villaizán",
+     "orcid": "0000-0003-2065-0601",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "externalia",
+   "nombre": "ExternalIA",
+   "url": "https://fborrasumh.github.io/externalia/",
+   "repo": "https://github.com/fborrasumh/externalia",
+   "doi": "10.5281/zenodo.25371123",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ciencias Ambientales",
+   "asignatura": "Economía y Política Ambiental",
+   "codigo": "1578",
+   "rama": "Ciencias",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Francisco José del Campo Gomis",
+     "orcid": "0000-0003-2302-5473",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "herbaria",
+   "nombre": "HerbarIA",
+   "url": "https://fborrasumh.github.io/herbaria/",
+   "repo": "https://github.com/fborrasumh/herbaria",
+   "doi": "10.5281/zenodo.23116647",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ciencias Ambientales",
+   "asignatura": "Botánica",
+   "codigo": "1088",
+   "rama": "Ciencias",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Joaquín Moreno Compañ",
+     "orcid": "0000-0002-5483-3417",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": null,
+   "galeria": "curada"
+  },
+  {
+   "id": "phytodiagnostix",
+   "nombre": "PhytoDiagnostix",
+   "url": "https://fborrasumh.github.io/phytodiagnostix/",
+   "repo": "https://github.com/fborrasumh/phytodiagnostix",
+   "doi": "10.5281/zenodo.23142093",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ciencias Ambientales",
+   "asignatura": "Diagnóstico vegetal",
+   "codigo": null,
+   "rama": "Ciencias",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Emma García Pastor",
+     "orcid": "0000-0002-4959-9419",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": null,
+   "galeria": "curada"
+  },
+  {
+   "id": "simuplanta",
+   "nombre": "SimuPlanta AI",
+   "url": "https://fborrasumh.github.io/simuplanta/",
+   "repo": "https://github.com/fborrasumh/simuplanta",
+   "doi": "10.5281/zenodo.23138255",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ciencias Ambientales",
+   "asignatura": "Fisiología Vegetal",
+   "codigo": "1143",
+   "rama": "Ciencias",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "María Emma García Pastor",
+     "orcid": "0000-0002-4959-9419",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": null,
+   "galeria": "curada"
+  },
+  {
+   "id": "umh3615",
+   "nombre": "umh3615",
+   "url": "https://campusia-biotecnologia-bioingenieria.github.io/umh3615/",
+   "repo": "https://github.com/campusia-biotecnologia-bioingenieria/umh3615",
+   "doi": "10.5281/zenodo.25466108",
+   "universidad": "UMH",
+   "titulacion": "Máster Universitario en Biotecnología y Bioingeniería",
+   "asignatura": "Actividad investigadora y su financiación",
+   "codigo": "3615",
+   "rama": "Ciencias",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Laura Marroquí Esclapez",
+     "orcid": "0000-0003-2931-9317",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Piedad Nieves de Aza Moya",
+     "orcid": "0000-0001-9316-4407",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Pablo Andrés Velásquez Castillo",
+     "orcid": "0000-0002-5142-4992",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Isabel Devesa Giner",
+     "orcid": "0000-0003-0922-453X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Cristina Soto Sánchez",
+     "orcid": "0000-0003-4447-5967",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Antonio Ferrer-Montiel",
+     "orcid": "0000-0002-2973-6607",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Luis Pérez García-Estañ",
+     "orcid": "0000-0003-4078-8763",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Pedro Zapater Hernández",
+     "orcid": "0000-0001-7927-858X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Luis Micol Molina",
+     "orcid": "0000-0002-0396-1750",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Cristina Ripoll Orts",
+     "orcid": "0000-0003-0935-8722",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Ana Belén Ropero Lara",
+     "orcid": "0000-0002-6503-7598",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Francisco Javier Gómez Pérez",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Roche Collado",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Sara Jover Gil",
+     "orcid": "0000-0002-0055-8843",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Gregorio Joaquín Fernández Ballester",
+     "orcid": "0000-0002-5412-8611",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Rosa Ponce Molet",
+     "orcid": "0000-0003-0770-4230",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Barrajón Catalán",
+     "orcid": "0000-0001-8113-0795",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Ángela Sastre Santos",
+     "orcid": "0000-0002-8835-2486",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "optimizia",
+   "nombre": "OptimizIA",
+   "url": "https://fborrasumh.github.io/optimizia/",
+   "repo": "https://github.com/fborrasumh/optimizia",
+   "doi": "10.5281/zenodo.24045835",
+   "universidad": "UMH",
+   "titulacion": "Máster en Estadística Computacional y Ciencia de Datos",
+   "asignatura": "Técnicas Avanzadas de Optimización",
+   "codigo": "8265",
+   "rama": "Ciencias",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Mercedes Landete Ruiz",
+     "orcid": "0000-0002-5201-0476",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Juan Francisco Monge Ivars",
+     "orcid": "0000-0003-1224-1867",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "casoia",
+   "nombre": "CasoIA",
+   "url": "https://fborrasumh.github.io/casoia/",
+   "repo": "https://github.com/fborrasumh/casoia",
+   "doi": "10.5281/zenodo.23335768",
+   "universidad": "UMH",
+   "titulacion": "Grado en Administración y Dirección de Empresas",
+   "asignatura": "Contabilidad de Sociedades",
+   "codigo": "2172",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Mónica González Morales",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "culturia",
+   "nombre": "CulturIA",
+   "url": "https://fborrasumh.github.io/culturia/",
+   "repo": "https://github.com/fborrasumh/culturia",
+   "doi": "10.5281/zenodo.23460349",
+   "universidad": "UMH",
+   "titulacion": "Grado en Administración y Dirección de Empresas",
+   "asignatura": "Marketing Internacional",
+   "codigo": null,
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Andreas Kanther",
+     "orcid": "0000-0001-7167-2179",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "internacional",
+   "nombre": "Internacional",
+   "url": "https://fborrasumh.github.io/internacional/",
+   "repo": "https://github.com/fborrasumh/internacional",
+   "doi": "10.5281/zenodo.24803399",
+   "universidad": "UMH",
+   "titulacion": "Grado en Administración y Dirección de Empresas",
+   "asignatura": "Economía Internacional",
+   "codigo": "2169",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María José López Sánchez",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Luis Francisco Brotons Muro",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Javier Riera Andrés",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "internacionalia",
+   "nombre": "InternacionalIA",
+   "url": "https://fborrasumh.github.io/internacionalia/",
+   "repo": "https://github.com/fborrasumh/internacionalia",
+   "doi": "10.5281/zenodo.23158465",
+   "universidad": "UMH",
+   "titulacion": "Grado en Administración y Dirección de Empresas",
+   "asignatura": "Dirección Internacional de la Empresa",
+   "codigo": "2189",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Antonia Vaquero Sánchez",
+     "orcid": "0009-0000-1724-5301",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": null,
+   "galeria": "curada"
+  },
+  {
+   "id": "audiencia",
+   "nombre": "AudiencIA",
+   "url": "https://fborrasumh.github.io/audiencia/",
+   "repo": "https://github.com/fborrasumh/audiencia",
+   "doi": "10.5281/zenodo.25394680",
+   "universidad": "UMH",
+   "titulacion": "Grado en Comunicación Audiovisual",
+   "asignatura": "Introducción a la Estadística",
+   "codigo": "3571",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Juan Aparicio Baeza",
+     "orcid": "0000-0002-0867-0004",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Francisco Javier Amorós Cortés",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "administrativia",
+   "nombre": "AdministrativIA",
+   "url": "https://fborrasumh.github.io/administrativia/",
+   "repo": "https://github.com/fborrasumh/administrativia",
+   "doi": "10.5281/zenodo.23891817",
+   "universidad": "UMH",
+   "titulacion": "Grado en Derecho",
+   "asignatura": "Derecho Administrativo I",
+   "codigo": "1189",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Antonio Tardío Pato",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "curia",
+   "nombre": "CurIA",
+   "url": "https://fborrasumh.github.io/curia/",
+   "repo": "https://github.com/fborrasumh/curia",
+   "doi": "10.5281/zenodo.24111387",
+   "universidad": "UMH",
+   "titulacion": "Grado en Derecho",
+   "asignatura": "Historia del Derecho",
+   "codigo": "1193",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Antonio Pérez Juan",
+     "orcid": "0000-0002-9973-683X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Sara Moreno Tejada",
+     "orcid": "0000-0003-3154-7730",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "iushistoria",
+   "nombre": "IusHistorIA",
+   "url": "https://fborrasumh.github.io/iushistoria/",
+   "repo": "https://github.com/fborrasumh/iushistoria",
+   "doi": "10.5281/zenodo.23830365",
+   "universidad": "UMH",
+   "titulacion": "Grado en Derecho",
+   "asignatura": "Historia del Derecho",
+   "codigo": "1193",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Antonio Pérez Juan",
+     "orcid": "0000-0002-9973-683X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Sara Moreno Tejada",
+     "orcid": "0000-0003-3154-7730",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "mercantia",
+   "nombre": "MercantIA",
+   "url": "https://fborrasumh.github.io/mercantia/",
+   "repo": "https://github.com/fborrasumh/mercantia",
+   "doi": "10.5281/zenodo.24801113",
+   "universidad": "UMH",
+   "titulacion": "Grado en Derecho",
+   "asignatura": "Derecho del Mercado y Concursal",
+   "codigo": "1427",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Carlos Espigares Huete",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Carlos Pérez Pomares",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Mario Alberto Pomares Caballero",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "tributia",
+   "nombre": "TributIA",
+   "url": "https://fborrasumh.github.io/tributia/",
+   "repo": "https://github.com/fborrasumh/tributia",
+   "doi": "10.5281/zenodo.25138813",
+   "universidad": "UMH",
+   "titulacion": "Grado en Derecho",
+   "asignatura": "Asesoramiento y Práctica Tributaria",
+   "codigo": "1453",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Eva Aliaga Agulló",
+     "orcid": "0000-0002-2968-2821",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Soledad Micone",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "originalia",
+   "nombre": "OriginalIA",
+   "url": "https://fborrasumh.github.io/originalia/",
+   "repo": "https://github.com/fborrasumh/originalia",
+   "doi": "10.5281/zenodo.24699415",
+   "universidad": "UMH",
+   "titulacion": "Grado en Gestión, Tecnología y Moda",
+   "asignatura": "Propiedad Intelectual",
+   "codigo": "8527",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Cristina López Sánchez",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Cristina Pastor Valcárcel",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "statperiodismo",
+   "nombre": "StatPeriodismo",
+   "url": "https://fborrasumh.github.io/statperiodismo/",
+   "repo": "https://github.com/fborrasumh/statperiodismo",
+   "doi": "10.5281/zenodo.24062699",
+   "universidad": "UMH",
+   "titulacion": "Grado en Periodismo",
+   "asignatura": "Estadística",
+   "codigo": "1200",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Juan Francisco Monge Ivars",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Santiago García Cremades",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Fernando Borrás"
+    },
+    {
+     "nombre": "Federico Botella"
+    },
+    {
+     "nombre": "Inés Hernández"
+    },
+    {
+     "nombre": "M.ª Asunción Martínez Mayoral",
+     "orcid": "0000-0001-6944-7335"
+    },
+    {
+     "nombre": "Josep Moltó"
+    },
+    {
+     "nombre": "Javier Morales"
+    }
+   ],
+   "idiomas": null,
+   "galeria": "curada"
+  },
+  {
+   "id": "consultoria",
+   "nombre": "ConsultorIA",
+   "url": "https://fborrasumh.github.io/consultoria/",
+   "repo": "https://github.com/fborrasumh/consultoria",
+   "doi": "10.5281/zenodo.23100122",
+   "universidad": "UMH",
+   "titulacion": "Grado en Periodismo · Comunicación Audiovisual",
+   "asignatura": null,
+   "codigo": null,
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Alberto García Avilés",
+     "orcid": "0000-0001-7854-3476",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": null,
+   "galeria": "curada"
+  },
+  {
+   "id": "ciberdelincuencia",
+   "nombre": "CiberdelincuencIA",
+   "url": "https://fborrasumh.github.io/ciberdelincuencia/",
+   "repo": "https://github.com/fborrasumh/ciberdelincuencia",
+   "doi": "10.5281/zenodo.23812669",
+   "universidad": "UMH",
+   "titulacion": "Grado en Seguridad Pública y Privada",
+   "asignatura": "Cibercrimen y Ciberseguridad",
+   "codigo": "8059",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Fernando Miró Llinares",
+     "orcid": "0000-0001-6379-5857",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Mario Santisteban Galarza",
+     "orcid": "0000-0002-6191-3044"
+    },
+    {
+     "nombre": "Aiala Tejada García de Garayo",
+     "orcid": "0009-0006-1866-5889"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "finanzia",
+   "nombre": "FinanzIA",
+   "url": "https://fborrasumh.github.io/finanzia/",
+   "repo": "https://github.com/fborrasumh/finanzia",
+   "doi": "10.5281/zenodo.25137414",
+   "universidad": "UMH",
+   "titulacion": "Máster en Administración y Dirección de Empresas (MBA)",
+   "asignatura": "Dirección Económico-Financiera",
+   "codigo": "3216",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Francisco González Carbonell",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Antonio Cavero Rubio",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Victoria Ferrández Serrano",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Julio Naranjo Berenguer",
+     "afiliacion": "Profesorado externo del MBA, Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "controlmotoria",
+   "nombre": "ControlMotorIA",
+   "url": "https://fborrasumh.github.io/controlmotoria/",
+   "repo": "https://github.com/fborrasumh/controlmotoria",
+   "doi": "10.5281/zenodo.23990315",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "asignatura": "Control Motor",
+   "codigo": "949",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Francisco Javier Moreno Hernández",
+     "orcid": "0000-0002-2520-892X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "paradeportia",
+   "nombre": "ParaDeportIA",
+   "url": "https://fborrasumh.github.io/paradeportia/",
+   "repo": "https://github.com/fborrasumh/paradeportia",
+   "doi": "10.5281/zenodo.25137838",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "asignatura": "Actividad Física y Deportes Adaptados",
+   "codigo": "1618",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Raúl Reina Vaíllo",
+     "orcid": "0000-0003-0279-7802",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Alba Roldán Romero",
+     "orcid": "0000-0001-5232-5825",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Charlotte Katrien Messiaen De Smet",
+     "orcid": "0000-0002-6363-4145",
+     "afiliacion": "Centro de Investigación del Deporte, Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "planificaia",
+   "nombre": "PlanificaIA",
+   "url": "https://fborrasumh.github.io/planificaia/",
+   "repo": "https://github.com/fborrasumh/planificaia",
+   "doi": "10.5281/zenodo.23091369",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "asignatura": "Planificación del Entrenamiento Deportivo",
+   "codigo": "1617",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Manuel Moya Ramón",
+     "orcid": "0000-0002-2291-5899",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "planificaia-docente",
+   "nombre": "PlanificaIA Docente",
+   "url": "https://fborrasumh.github.io/planificaia-docente/",
+   "repo": "https://github.com/fborrasumh/planificaia-docente",
+   "doi": "10.5281/zenodo.23091372",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ciencias de la Actividad Física y del Deporte",
+   "asignatura": "Planificación del Entrenamiento Deportivo",
+   "codigo": "1617",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Manuel Moya Ramón",
+     "orcid": "0000-0002-2291-5899",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": null,
+   "galeria": "curada"
+  },
+  {
+   "id": "cromatia",
+   "nombre": "CromatIA",
+   "url": "https://fborrasumh.github.io/cromatia/",
+   "repo": "https://github.com/fborrasumh/cromatia",
+   "doi": "10.5281/zenodo.23385805",
+   "universidad": "UMH",
+   "titulacion": "Grado en Farmacia",
+   "asignatura": "Técnicas Instrumentales",
+   "codigo": "1708",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Barrajón Catalán",
+     "orcid": "0000-0001-8113-0795",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "disolvia",
+   "nombre": "DisolvIA",
+   "url": "https://fborrasumh.github.io/disolvia/",
+   "repo": "https://github.com/fborrasumh/disolvia",
+   "doi": "10.5281/zenodo.23168927",
+   "universidad": "UMH",
+   "titulacion": "Grado en Farmacia",
+   "asignatura": "Fisicoquímica",
+   "codigo": "1707",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Montserrat Varea Morcillo",
+     "orcid": "0000-0001-9153-4953",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "farmacoforia",
+   "nombre": "FarmacoforIA",
+   "url": "https://fborrasumh.github.io/farmacoforia/",
+   "repo": "https://github.com/fborrasumh/farmacoforia",
+   "doi": "10.5281/zenodo.23416307",
+   "universidad": "UMH",
+   "titulacion": "Grado en Farmacia",
+   "asignatura": "Química Farmacéutica I",
+   "codigo": "1692",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Nathalie Zink Lorre",
+     "orcid": "0000-0003-3081-995X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "galenia",
+   "nombre": "GalenIA",
+   "url": "https://fborrasumh.github.io/galenia/",
+   "repo": "https://github.com/fborrasumh/galenia",
+   "doi": "10.5281/zenodo.23662857",
+   "universidad": "UMH",
+   "titulacion": "Grado en Farmacia",
+   "asignatura": "Galénica II",
+   "codigo": "1680",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Barrajón Catalán",
+     "orcid": "0000-0001-8113-0795",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "inorganicia",
+   "nombre": "InorgánicIA",
+   "url": "https://fborrasumh.github.io/inorganicia/",
+   "repo": "https://github.com/fborrasumh/inorganicia",
+   "doi": "10.5281/zenodo.24786551",
+   "universidad": "UMH",
+   "titulacion": "Grado en Farmacia",
+   "asignatura": "Química General e Inorgánica",
+   "codigo": "1159",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Ricardo Mallavia Marín",
+     "orcid": "0000-0001-8058-1009",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Rocío Díaz Puertas",
+     "orcid": "0000-0002-3288-5697",
+     "afiliacion": "Universidad Miguel Hernández de Elche (IDiBE)"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "laboratoria",
+   "nombre": "LaboratorIA",
+   "url": "https://fborrasumh.github.io/laboratoria/",
+   "repo": "https://github.com/fborrasumh/laboratoria",
+   "doi": "10.5281/zenodo.23451768",
+   "universidad": "UMH",
+   "titulacion": "Grado en Farmacia",
+   "asignatura": "Técnicas de Laboratorio",
+   "codigo": "1160",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Jorge Follana Berná",
+     "orcid": "0000-0002-0142-0520",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "biopyia",
+   "nombre": "BioPyIA",
+   "url": "https://fborrasumh.github.io/biopyia/",
+   "repo": "https://github.com/fborrasumh/biopyia",
+   "doi": "10.5281/zenodo.23198314",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Bioestadística",
+   "codigo": "1964",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "familia",
+   "nombre": "FamilIA",
+   "url": "https://fborrasumh.github.io/familia/",
+   "repo": "https://github.com/fborrasumh/familia",
+   "doi": "10.5281/zenodo.24128865",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Medicina Familiar y Comunitaria",
+   "codigo": "1960",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Domingo Luis Orozco Beltrán",
+     "orcid": "0000-0002-8231-2635",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Concepción Carratalá Munuera",
+     "orcid": "0000-0002-1303-6294",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Salvador Pertusa Martínez",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Juan Manuel Zazo Menargues",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Vicente Francisco Gil Guillén",
+     "orcid": "0000-0003-3793-9786",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Manuel Sánchez Mollá",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Hermida Campa",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Adriana López-Pineda",
+     "orcid": "0000-0002-2117-0178",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Rafael Piñol Pleguezuelos",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Manuel Carlos Salas Tomás",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Concepción Sánchez Botella",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Rafael Gandulla Soriano",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María José Ramos Maestre",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Inmaculada Candela García",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Ana Margarita González Ferreño",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "inmunia",
+   "nombre": "InmunIA",
+   "url": "https://fborrasumh.github.io/inmunia/",
+   "repo": "https://github.com/fborrasumh/inmunia",
+   "doi": "10.5281/zenodo.24477918",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Inmunología y Alergología",
+   "codigo": "1947",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Esther Caparrós Cayuela",
+     "orcid": "0000-0002-9681-0408",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "itineraria",
+   "nombre": "ItinerarIA",
+   "url": "https://fborrasumh.github.io/itineraria/",
+   "repo": "https://github.com/fborrasumh/itineraria",
+   "doi": "10.5281/zenodo.23352037",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Historia de la Medicina, Documentación y Antropología Médica",
+   "codigo": "1019",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Perdiguero Gil",
+     "orcid": "0000-0003-0870-3512",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "metabolia",
+   "nombre": "MetabolIA",
+   "url": "https://fborrasumh.github.io/metabolia/",
+   "repo": "https://github.com/fborrasumh/metabolia",
+   "doi": "10.5281/zenodo.23591721",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Bioquímica II",
+   "codigo": "1024",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Luis Miguel Gutiérrez Pérez",
+     "orcid": "0000-0002-0512-7858",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Heliodoro Villanueva Roig",
+     "orcid": "0000-0002-4057-2113",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Juan Antonio Reig Macià",
+     "orcid": "0000-0002-5947-7183",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "moleculia",
+   "nombre": "MoleculIA",
+   "url": "https://fborrasumh.github.io/moleculia/",
+   "repo": "https://github.com/fborrasumh/moleculia",
+   "doi": "10.5281/zenodo.23591709",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Bioquímica I",
+   "codigo": "1025",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Javier Sáez Valero",
+     "orcid": "0000-0001-7480-320X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Heliodoro Villanueva Roig",
+     "orcid": "0000-0002-4057-2113",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Luis Miguel Gutiérrez Pérez",
+     "orcid": "0000-0002-0512-7858",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "nefria",
+   "nombre": "NefrIA",
+   "url": "https://fborrasumh.github.io/nefria/",
+   "repo": "https://github.com/fborrasumh/nefria",
+   "doi": "10.5281/zenodo.23692688",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Patología Médico-Quirúrgica del Sistema Nefrourinario",
+   "codigo": "1956",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Luis Gómez Pérez",
+     "orcid": "0000-0003-1396-0484",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "preventia",
+   "nombre": "PreventIA",
+   "url": "https://fborrasumh.github.io/preventia/",
+   "repo": "https://github.com/fborrasumh/preventia",
+   "doi": "10.5281/zenodo.24492190",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Medicina Preventiva y Salud Pública",
+   "codigo": "1963",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Asunción Pastor Valero",
+     "orcid": "0000-0001-9282-5787",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Teresa Gea Velázquez de Castro",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Juana Requena Puche",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "psicomedia",
+   "nombre": "PsicoMedIA",
+   "url": "https://fborrasumh.github.io/psicomedia/",
+   "repo": "https://github.com/fborrasumh/psicomedia",
+   "doi": "10.5281/zenodo.23591665",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Psicología",
+   "codigo": "1018",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Sofía López Roig",
+     "orcid": "0000-0001-5303-4085",
+     "afiliacion": "Departamento de Ciencias del Comportamiento y Salud, Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Ainara Nardi Rodríguez",
+     "orcid": "0000-0003-3219-4973",
+     "afiliacion": "Departamento de Ciencias del Comportamiento y Salud, Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María de los Ángeles Pastor Mira",
+     "orcid": "0000-0002-9574-1666",
+     "afiliacion": "Departamento de Ciencias del Comportamiento y Salud, Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "pymedia",
+   "nombre": "PyMedIA",
+   "url": "https://fborrasumh.github.io/pymedia/",
+   "repo": "https://github.com/fborrasumh/pymedia",
+   "doi": "10.5281/zenodo.23187316",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Bioestadística",
+   "codigo": "1964",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "sindromia",
+   "nombre": "SindromIA",
+   "url": "https://fborrasumh.github.io/sindromia/",
+   "repo": "https://github.com/fborrasumh/sindromia",
+   "doi": "10.5281/zenodo.25466098",
+   "universidad": "UMH",
+   "titulacion": "Grado en Medicina",
+   "asignatura": "Patología General",
+   "codigo": "1931",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Manuel Ramos Rincón",
+     "orcid": "0000-0002-6501-9867",
+     "afiliacion": "Universidad Miguel Hernández de Elche, Departamento de Medicina Clínica"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "psicohistoria",
+   "nombre": "PsicoHistorIA",
+   "url": "https://fborrasumh.github.io/psicohistoria/",
+   "repo": "https://github.com/fborrasumh/psicohistoria",
+   "doi": "10.5281/zenodo.25251665",
+   "universidad": "UMH",
+   "titulacion": "Grado en Psicología",
+   "asignatura": "Historia de la Psicología",
+   "codigo": "942",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Beatriz Martín del Río",
+     "orcid": "0000-0002-3917-4556",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "salubria",
+   "nombre": "SalubrIA",
+   "url": "https://fborrasumh.github.io/salubria/",
+   "repo": "https://github.com/fborrasumh/salubria",
+   "doi": "10.5281/zenodo.24515008",
+   "universidad": "UMH",
+   "titulacion": "Grado en Terapia Ocupacional",
+   "asignatura": "Salud Pública",
+   "codigo": "2071",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Manuela García de la Hera",
+     "orcid": "0000-0001-5742-2704",
+     "afiliacion": "Universidad Miguel Hernández de Elche · Dpto. de Salud Pública, Historia de la Ciencia y Ginecología"
+    },
+    {
+     "nombre": "Laura Torres Collado",
+     "orcid": "0000-0003-2842-1344",
+     "afiliacion": "Universidad Miguel Hernández de Elche · Dpto. de Salud Pública, Historia de la Ciencia y Ginecología"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh8694",
+   "nombre": "umh8694",
+   "url": "https://campusia-emotionmaster.github.io/umh8694/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8694",
+   "doi": "10.5281/zenodo.25249341",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Anatomía y fisiología de la piel y sus anejos",
+   "codigo": "8694",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Michela Bosetti",
+     "orcid": "0000-0002-3682-8702",
+     "afiliacion": "Università del Piemonte Orientale"
+    },
+    {
+     "nombre": "Dmitry Lim",
+     "orcid": "0000-0002-4316-2654",
+     "afiliacion": "Università del Piemonte Orientale"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh8696",
+   "nombre": "umh8696",
+   "url": "https://campusia-emotionmaster.github.io/umh8696/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8696",
+   "doi": "10.5281/zenodo.25303810",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Estadística, análisis de datos y epidemiología",
+   "codigo": "8696",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Maurizio Rinaldi",
+     "orcid": "0000-0003-1346-1634",
+     "afiliacion": "Università del Piemonte Orientale"
+    },
+    {
+     "nombre": "Sarah Cargnin",
+     "orcid": "0000-0001-6242-7817",
+     "afiliacion": "Università del Piemonte Orientale"
+    },
+    {
+     "nombre": "Francesco Barone-Adesi",
+     "orcid": "0000-0003-1550-436X",
+     "afiliacion": "Università del Piemonte Orientale"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh8708",
+   "nombre": "umh8708",
+   "url": "https://campusia-emotionmaster.github.io/umh8708/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8708",
+   "doi": "10.5281/zenodo.25304911",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Desarrollo de nuevos productos para el cuidado de la piel",
+   "codigo": "8708",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Asia Fernández-Carvajal",
+     "orcid": "0000-0003-2741-1427",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Isabel Devesa Giner",
+     "orcid": "0000-0003-0922-453X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Magdalena Nikolaeva-Koleva",
+     "orcid": "0000-0002-2617-3108",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh8709",
+   "nombre": "umh8709",
+   "url": "https://campusia-emotionmaster.github.io/umh8709/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8709",
+   "doi": "10.5281/zenodo.25336409",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Técnicas analíticas de productos e ingredientes",
+   "codigo": "8709",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Barrajón-Catalán",
+     "orcid": "0000-0001-8113-0795",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Rocío Díaz-Puertas",
+     "orcid": "0000-0002-3288-5697",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Vicente Micol",
+     "orcid": "0000-0001-8089-0696",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Francisco Javier Álvarez-Martínez",
+     "orcid": "0000-0002-5275-1282",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Losada-Echeberría",
+     "orcid": "0000-0002-9083-3692",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh8710",
+   "nombre": "umh8710",
+   "url": "https://campusia-emotionmaster.github.io/umh8710/",
+   "repo": "https://github.com/campusia-emotionmaster/umh8710",
+   "doi": "10.5281/zenodo.25337479",
+   "universidad": "UMH",
+   "titulacion": "Máster Erasmus Mundus EMOTION en Ciencias en Salud y Cuidado de la Piel",
+   "asignatura": "Modelos de piel in vitro para ensayo y evaluación",
+   "codigo": "8710",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Herranz-López",
+     "orcid": "0000-0002-1819-7978",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Magdalena Nikolaeva-Koleva",
+     "orcid": "0000-0002-2617-3108",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Gregorio Fernández-Ballester",
+     "orcid": "0000-0002-5412-8611",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Vicente Micol",
+     "orcid": "0000-0001-8089-0696",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Enrique Barrajón-Catalán",
+     "orcid": "0000-0001-8113-0795",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Asia Fernández-Carvajal",
+     "orcid": "0000-0003-2741-1427",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "posologia",
+   "nombre": "PosologIA",
+   "url": "https://fborrasumh.github.io/posologia/",
+   "repo": "https://github.com/fborrasumh/posologia",
+   "doi": "10.5281/zenodo.25305671",
+   "universidad": "UMH",
+   "titulacion": "Máster Universitario en Farmacocinética Clínica e Individualización Posológica",
+   "asignatura": "Análisis Farmacocinético y Farmacodinámico II",
+   "codigo": "8780",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Amelia Ramón López",
+     "orcid": "0000-0002-2848-4743",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Ricardo Nalda Molina",
+     "orcid": "0000-0001-7183-6372",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh617",
+   "nombre": "umh617",
+   "url": "https://campusia-masterclinicaquirurgica.github.io/umh617/",
+   "repo": "https://github.com/campusia-masterclinicaquirurgica/umh617",
+   "doi": "10.5281/zenodo.25466114",
+   "universidad": "UMH",
+   "titulacion": "Máster Universitario en Investigación Clínica y Quirúrgica",
+   "asignatura": "Metodología de investigación I",
+   "codigo": "617",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Emilio Flores Pardo",
+     "orcid": "0000-0001-7524-0808",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "José Antonio Quesada Rico",
+     "orcid": "0000-0002-6947-7531",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Concepción Carratalá Munuera",
+     "orcid": "0000-0002-1303-6294",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Lucy Anne Parker",
+     "orcid": "0000-0002-2362-4057",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Purificación González Delgado",
+     "orcid": "0000-0002-1192-8475",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Javier Muriel Serrano",
+     "orcid": "0000-0003-0048-9451",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Dolores Marhuenda Amorós",
+     "orcid": "0000-0002-2192-5497",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María José Prieto Castelló",
+     "orcid": "0000-0002-8897-5392",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Domingo Orozco Beltrán",
+     "orcid": "0000-0002-8231-2635",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "umh3645",
+   "nombre": "umh3645",
+   "url": "https://campusia-mastermedurgencias.github.io/umh3645/",
+   "repo": "https://github.com/campusia-mastermedurgencias/umh3645",
+   "doi": "10.5281/zenodo.25466118",
+   "universidad": "UMH",
+   "titulacion": "Máster Universitario en Medicina de Urgencias-Emergencias",
+   "asignatura": "Ámbitos, bases bioéticas y seguridad del paciente",
+   "codigo": "3645",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Pedro Zapater Hernández",
+     "orcid": "0000-0001-7927-858X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Cecilia Magdalena Egoavil Rojas",
+     "orcid": "0000-0003-0166-4901",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Ana Carolina Londoño Ramírez",
+     "orcid": "0000-0002-3702-3789",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Aarón Gutiérrez Pastor",
+     "orcid": "0000-0002-0246-8710",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Concepción Carratalá-Munuera",
+     "orcid": "0000-0002-1303-6294",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Isidro Aguado Sempere",
+     "orcid": "0000-0003-4625-122X",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "anamnesia",
+   "nombre": "AnamnesIA",
+   "url": "https://fborrasumh.github.io/anamnesia/",
+   "repo": "https://github.com/fborrasumh/anamnesia",
+   "doi": "10.5281/zenodo.24186888",
+   "universidad": "UMH",
+   "titulacion": "Máster en Medicina Estética Integral y Antienvejecimiento",
+   "asignatura": "Anamnesis",
+   "codigo": null,
+   "rama": "Ciencias de la Salud",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Elena Caride Miana",
+     "orcid": "0000-0002-7620-4857",
+     "afiliacion": "Dra. Caride Medicina Estética & Antiaging"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "consentia",
+   "nombre": "ConsentIA",
+   "url": "https://fborrasumh.github.io/consentia/",
+   "repo": "https://github.com/fborrasumh/consentia",
+   "doi": "10.5281/zenodo.24187235",
+   "universidad": "UMH",
+   "titulacion": "Máster en Medicina Estética Integral y Antienvejecimiento",
+   "asignatura": "Consentimiento informado",
+   "codigo": null,
+   "rama": "Ciencias de la Salud",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Elena Caride Miana",
+     "orcid": "0000-0002-7620-4857",
+     "afiliacion": "Dra. Caride Medicina Estética & Antiaging"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "cumplia",
+   "nombre": "CumplIA",
+   "url": "https://fborrasumh.github.io/cumplia/",
+   "repo": "https://github.com/fborrasumh/cumplia",
+   "doi": "10.5281/zenodo.24214569",
+   "universidad": "UMH",
+   "titulacion": "Máster en Medicina Estética Integral y Antienvejecimiento",
+   "asignatura": "Cumplimiento normativo",
+   "codigo": null,
+   "rama": "Ciencias de la Salud",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Elena Caride Miana",
+     "orcid": "0000-0002-7620-4857",
+     "afiliacion": "Dra. Caride Medicina Estética & Antiaging"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "dermatoscopia",
+   "nombre": "DermatoscopIA",
+   "url": "https://fborrasumh.github.io/dermatoscopia/",
+   "repo": "https://github.com/fborrasumh/dermatoscopia",
+   "doi": "10.5281/zenodo.24203717",
+   "universidad": "UMH",
+   "titulacion": "Máster en Medicina Estética Integral y Antienvejecimiento",
+   "asignatura": "Dermatoscopia",
+   "codigo": null,
+   "rama": "Ciencias de la Salud",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Elena Caride Miana",
+     "orcid": "0000-0002-7620-4857",
+     "afiliacion": "Dra. Caride Medicina Estética & Antiaging"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "esteticia",
+   "nombre": "EstéticIA",
+   "url": "https://fborrasumh.github.io/esteticia/",
+   "repo": "https://github.com/fborrasumh/esteticia",
+   "doi": "10.5281/zenodo.24175185",
+   "universidad": "UMH",
+   "titulacion": "Máster en Medicina Estética Integral y Antienvejecimiento",
+   "asignatura": null,
+   "codigo": null,
+   "rama": "Ciencias de la Salud",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Elena Caride Miana",
+     "orcid": "0000-0002-7620-4857",
+     "afiliacion": "Dra. Caride Medicina Estética & Antiaging"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "labia",
+   "nombre": "LabIA",
+   "url": "https://fborrasumh.github.io/labia/",
+   "repo": "https://github.com/fborrasumh/labia",
+   "doi": "10.5281/zenodo.24596668",
+   "universidad": "UMH",
+   "titulacion": "Máster en Medicina Estética Integral y Antienvejecimiento",
+   "asignatura": "Clasificación labial",
+   "codigo": null,
+   "rama": "Ciencias de la Salud",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Elena Caride Miana",
+     "orcid": "0000-0002-7620-4857",
+     "afiliacion": "Dra. Caride Medicina Estética & Antiaging"
+    },
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "pautia",
+   "nombre": "PautIA",
+   "url": "https://fborrasumh.github.io/pautia/",
+   "repo": "https://github.com/fborrasumh/pautia",
+   "doi": "10.5281/zenodo.24196829",
+   "universidad": "UMH",
+   "titulacion": "Máster en Medicina Estética Integral y Antienvejecimiento",
+   "asignatura": "Pauta de tratamiento",
+   "codigo": null,
+   "rama": "Ciencias de la Salud",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Elena Caride Miana",
+     "orcid": "0000-0002-7620-4857",
+     "afiliacion": "Dra. Caride Medicina Estética & Antiaging"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "seguimia",
+   "nombre": "SeguimIA",
+   "url": "https://fborrasumh.github.io/seguimia/",
+   "repo": "https://github.com/fborrasumh/seguimia",
+   "doi": "10.5281/zenodo.24197607",
+   "universidad": "UMH",
+   "titulacion": "Máster en Medicina Estética Integral y Antienvejecimiento",
+   "asignatura": "Seguimiento",
+   "codigo": null,
+   "rama": "Ciencias de la Salud",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Elena Caride Miana",
+     "orcid": "0000-0002-7620-4857",
+     "afiliacion": "Dra. Caride Medicina Estética & Antiaging"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "urgencia",
+   "nombre": "UrgencIA",
+   "url": "https://fborrasumh.github.io/urgencia/",
+   "repo": "https://github.com/fborrasumh/urgencia",
+   "doi": "10.5281/zenodo.24185970",
+   "universidad": "UMH",
+   "titulacion": "Máster en Medicina Estética Integral y Antienvejecimiento",
+   "asignatura": "Urgencias en la consulta",
+   "codigo": null,
+   "rama": "Ciencias de la Salud",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Elena Caride Miana",
+     "orcid": "0000-0002-7620-4857",
+     "afiliacion": "Dra. Caride Medicina Estética & Antiaging"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "valoria",
+   "nombre": "ValorIA",
+   "url": "https://fborrasumh.github.io/valoria/",
+   "repo": "https://github.com/fborrasumh/valoria",
+   "doi": "10.5281/zenodo.24214890",
+   "universidad": "UMH",
+   "titulacion": "Máster en Medicina Estética Integral y Antienvejecimiento",
+   "asignatura": "Valoración facial",
+   "codigo": null,
+   "rama": "Ciencias de la Salud",
+   "ambito": "titulacion",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Elena Caride Miana",
+     "orcid": "0000-0002-7620-4857",
+     "afiliacion": "Dra. Caride Medicina Estética & Antiaging"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "optimia",
+   "nombre": "OptimIA",
+   "url": "https://fborrasumh.github.io/optimia/",
+   "repo": "https://github.com/fborrasumh/optimia",
+   "doi": "10.5281/zenodo.23352987",
+   "universidad": "UMH",
+   "titulacion": "Máster Universitario en Estadística Computacional y Ciencia de Datos para la Toma de Decisiones",
+   "asignatura": "Investigación Operativa",
+   "codigo": "2790",
+   "rama": "Ingeniería y Arquitectura",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Laura Antón Sánchez",
+     "orcid": "0000-0003-4707-8844",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "isomorfia",
+   "nombre": "IsomorfIA",
+   "url": "https://fborrasumh.github.io/isomorfia/",
+   "repo": "https://github.com/fborrasumh/isomorfia",
+   "doi": "10.5281/zenodo.23125394",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ingeniería Eléctrica",
+   "asignatura": "Automatización Industrial",
+   "codigo": "2210",
+   "rama": "Ingeniería y Arquitectura",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Ramón Ñeco García",
+     "orcid": "0000-0002-4338-3692",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": null,
+   "galeria": "curada"
+  },
+  {
+   "id": "circuitia",
+   "nombre": "CircuitIA",
+   "url": "https://fborrasumh.github.io/circuitia/",
+   "repo": "https://github.com/fborrasumh/circuitia",
+   "doi": "10.5281/zenodo.23137449",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ingeniería Eléctrica",
+   "asignatura": "Teoría de Circuitos",
+   "codigo": "2206",
+   "rama": "Ingeniería y Arquitectura",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Susana Fernández de Ávila",
+     "orcid": "0009-0003-3155-6458",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": null,
+   "galeria": "curada"
+  },
+  {
+   "id": "normativia",
+   "nombre": "NormativIA",
+   "url": "https://fborrasumh.github.io/normativia/",
+   "repo": "https://github.com/fborrasumh/normativia",
+   "doi": "10.5281/zenodo.23430567",
+   "universidad": "UMH",
+   "titulacion": "Grado en Ingeniería Eléctrica",
+   "asignatura": "Instalaciones Eléctricas de B.T.",
+   "codigo": "2225",
+   "rama": "Ingeniería y Arquitectura",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Sergio Valero Verdú",
+     "orcid": "0000-0002-9222-9173",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "odo105",
+   "nombre": "ODO-105",
+   "url": "https://campusia-unphu.github.io/odo105/",
+   "repo": "https://github.com/campusia-unphu/odo105",
+   "doi": "10.5281/zenodo.25211972",
+   "universidad": "UNPHU",
+   "titulacion": "Doctor en Odontología",
+   "asignatura": "Principios de Odontología",
+   "codigo": "ODO-105",
+   "rama": "Ciencias de la Salud",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Napoleón Berges-González",
+     "orcid": "0000-0002-4498-1475",
+     "afiliacion": "Universidad Nacional Pedro Henríquez Ureña (UNPHU)"
+    },
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "mat330",
+   "nombre": "MAT-330",
+   "url": "https://campusia-unphu.github.io/mat330/",
+   "repo": "https://github.com/campusia-unphu/mat330",
+   "doi": "10.5281/zenodo.25211093",
+   "universidad": "UNPHU",
+   "titulacion": "Ingeniería Civil",
+   "asignatura": "Estadística para Ingenieros",
+   "codigo": "MAT-330",
+   "rama": "Ingeniería y Arquitectura",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Jaime Vladimir González De La Cruz",
+     "orcid": "0009-0004-3458-9578",
+     "afiliacion": "Universidad Nacional Pedro Henríquez Ureña (UNPHU)"
+    },
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "agroprecisionia",
+   "nombre": "AgroPrecisiónIA",
+   "url": "https://fborrasumh.github.io/agroprecisionia/",
+   "repo": "https://github.com/fborrasumh/agroprecisionia",
+   "doi": "10.5281/zenodo.23801221",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Agricultura de Precisión",
+   "codigo": "0811BAP9UP-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Paúl Santiago Ortiz Tirado",
+     "orcid": "0000-0001-5004-1466",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi (UPEC), Ecuador"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "atmosferia",
+   "nombre": "AtmosferIA",
+   "url": "https://fborrasumh.github.io/atmosferia/",
+   "repo": "https://github.com/fborrasumh/atmosferia",
+   "doi": "10.5281/zenodo.23733988",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Meteorología y Climatología",
+   "codigo": "0811BMC3UB-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Francisco Javier Méndez Bravo",
+     "orcid": "0009-0005-4934-6533",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "chakria",
+   "nombre": "ChakrIA",
+   "url": "https://fborrasumh.github.io/chakria/",
+   "repo": "https://github.com/fborrasumh/chakria",
+   "doi": "10.5281/zenodo.23681361",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Agroecología Agrícola",
+   "codigo": "0811BIT1AA6UP-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Cristina Silva Cazar",
+     "orcid": "0009-0000-2440-3267",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "clorofilia",
+   "nombre": "ClorofilIA",
+   "url": "https://fborrasumh.github.io/clorofilia/",
+   "repo": "https://github.com/fborrasumh/clorofilia",
+   "doi": "10.5281/zenodo.23676087",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Fisiología Vegetal",
+   "codigo": "0811BFV4UB-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Guillermo Alexander Jácome Sarchi",
+     "orcid": "0009-0009-5311-2544",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "cosechia",
+   "nombre": "CosechIA",
+   "url": "https://fborrasumh.github.io/cosechia/",
+   "repo": "https://github.com/fborrasumh/cosechia",
+   "doi": "10.5281/zenodo.23744547",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Sistemas de Producción de Cultivos de Ciclo Corto",
+   "codigo": "ASPUPPP25",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Segundo Ramiro Mora Quilismal",
+     "orcid": "0000-0003-0487-4883",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "crianzia",
+   "nombre": "CrianzIA",
+   "url": "https://fborrasumh.github.io/crianzia/",
+   "repo": "https://github.com/fborrasumh/crianzia",
+   "doi": "10.5281/zenodo.24089483",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Sistemas de Producción de Especies Menores y Acuícolas",
+   "codigo": "0811BSPEMA6UP-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Jose Alfonso Angel Armas",
+     "orcid": "0009-0001-4066-1028",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "fertilia",
+   "nombre": "FertilIA",
+   "url": "https://fborrasumh.github.io/fertilia/",
+   "repo": "https://github.com/fborrasumh/fertilia",
+   "doi": "10.5281/zenodo.23686264",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Nutrición Vegetal",
+   "codigo": "0811BNV5UP-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Haddy Daniela Jácome Lucero",
+     "orcid": "0009-0006-5228-3905",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "fitopatia",
+   "nombre": "FitopatIA",
+   "url": "https://fborrasumh.github.io/fitopatia/",
+   "repo": "https://github.com/fborrasumh/fitopatia",
+   "doi": "10.5281/zenodo.23702307",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Fitopatología",
+   "codigo": "0811BF4UP-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Carlos David Herrera Ramírez",
+     "orcid": "0000-0001-6155-905X",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "homeostasia",
+   "nombre": "HomeostasIA",
+   "url": "https://fborrasumh.github.io/homeostasia/",
+   "repo": "https://github.com/fborrasumh/homeostasia",
+   "doi": "10.5281/zenodo.23880777",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Fisiología Animal",
+   "codigo": "0811BFA5UB-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Cindy Carolina López Guerrero",
+     "orcid": "0009-0008-5036-8416",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi (UPEC), Tulcán, Ecuador"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "inferencia",
+   "nombre": "InferencIA",
+   "url": "https://fborrasumh.github.io/inferencia/",
+   "repo": "https://github.com/fborrasumh/inferencia",
+   "doi": "10.5281/zenodo.23803718",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Estadística Inferencial y Diseño Experimental",
+   "codigo": "0811BEIDE6UB-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Jhon Jairo Peña Benitez",
+     "orcid": "0000-0002-0064-1436",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi (UPEC), Ecuador"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "microbia",
+   "nombre": "MicrobIA",
+   "url": "https://fborrasumh.github.io/microbia/",
+   "repo": "https://github.com/fborrasumh/microbia",
+   "doi": "10.5281/zenodo.23669273",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Microbiología",
+   "codigo": "0811BM2UB-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Nataly Tatiana Coronel Montesdeoca",
+     "orcid": "0009-0008-6478-7339",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "pastoria",
+   "nombre": "PastorIA",
+   "url": "https://fborrasumh.github.io/pastoria/",
+   "repo": "https://github.com/fborrasumh/pastoria",
+   "doi": "10.5281/zenodo.24093769",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Agroecología Pecuaria",
+   "codigo": "0811BIT1AP6UP-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Hernán Rigoberto Benavides Rosales",
+     "orcid": "0000-0001-9236-3076",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "praderia",
+   "nombre": "PraderIA",
+   "url": "https://fborrasumh.github.io/praderia/",
+   "repo": "https://github.com/fborrasumh/praderia",
+   "doi": "10.5281/zenodo.24093238",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Sistemas de Producción de Ganadería en Pastoreo",
+   "codigo": "0811BSPGP7UP-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Edisson Wladimir Villarreal Vizcaino",
+     "orcid": "0009-0001-3199-5667",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  },
+  {
+   "id": "racionia",
+   "nombre": "RacionIA",
+   "url": "https://fborrasumh.github.io/racionia/",
+   "repo": "https://github.com/fborrasumh/racionia",
+   "doi": "10.5281/zenodo.23675296",
+   "universidad": "UPEC",
+   "titulacion": "Carrera de Agropecuaria",
+   "asignatura": "Nutrición Animal",
+   "codigo": "0811BNA6UP-AJ2025",
+   "rama": "Agroalimentaria",
+   "ambito": "asignatura",
+   "autores": [
+    {
+     "nombre": "Fernando Borrás Rocher",
+     "orcid": "0000-0002-5519-4573",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "Luis Rodrigo Balarezo-Urresta",
+     "orcid": "0000-0001-5546-1259",
+     "afiliacion": "Universidad Politécnica Estatal del Carchi"
+    }
+   ],
+   "idiomas": [
+    "es",
+    "en",
+    "pt"
+   ],
+   "galeria": "curada"
+  }
+ ]
+}
